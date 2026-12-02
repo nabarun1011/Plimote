@@ -1,0 +1,15 @@
+
+{
+  "manifest_version": 3,
+  "name": "Plimote",
+  "version": "0.1.0",
+  "description": "Enhanced playback controls for Instagram videos and Reels.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+  

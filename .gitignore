@@ -1,0 +1,40 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Dependency and package folders
+node_modules/
+
+# Build and distribution output
+dist/
+build/
+web-ext-artifacts/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Archives and backups
+*.zip
+*.7z
+*.rar
+*.bak
+*.old
+
+
+# My notes and logs
+Project_Notes/
